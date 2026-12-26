@@ -10,7 +10,7 @@ I enjoy writing code, experimenting with performance, and getting as close to th
 
 ---
 
-### ⚙️ Technologies
+###Technologies
 
 <p>
 <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" height="20" />
@@ -30,11 +30,11 @@ I enjoy writing code, experimenting with performance, and getting as close to th
 ### 🖥️ Environment
 
 - Arch Linux
-- KDE Plasma / Hyprland
+- Hyprland
 - C · x86-64 Assembly
 - Terminal-centric workflow
 
-### 📂 Projects
+### Projects
 
 | Project | Description |
 |---|---|
