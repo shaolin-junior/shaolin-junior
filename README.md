@@ -10,7 +10,7 @@ I enjoy writing code, experimenting with performance, and getting as close to th
 
 ---
 
-###Technologies
+### Technologies
 
 <p>
 <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" height="20" />
@@ -27,7 +27,7 @@ I enjoy writing code, experimenting with performance, and getting as close to th
 <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" height="15" />
 </p>
 
-### 🖥️ Environment
+### Environment
 
 - Arch Linux
 - Hyprland
